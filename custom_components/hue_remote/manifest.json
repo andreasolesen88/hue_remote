@@ -7,5 +7,5 @@
   "documentation": "https://developers.meethue.com",
   "iot_class": "cloud_polling",
   "requirements": [],
-  "version": "1.1.0"
+  "version": "1.2.0"
 }

@@ -17,7 +17,7 @@ DOMAIN = "hue_remote"
 OAUTH2_AUTHORIZE = "https://api.meethue.com/v2/oauth2/authorize"
 OAUTH2_TOKEN = "https://api.meethue.com/v2/oauth2/token"
 ROUTE = "https://api.meethue.com/route"
-PLATFORMS = [Platform.LIGHT, Platform.SCENE, Platform.BINARY_SENSOR]
+PLATFORMS = [Platform.LIGHT, Platform.SCENE, Platform.BINARY_SENSOR, Platform.SENSOR]
 _LOGGER = logging.getLogger(__name__)
 
 
